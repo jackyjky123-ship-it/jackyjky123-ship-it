@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm JKY 👋</h1>
+<h1 align="center">Hi, I'm Lun Lytayhok (JKY) 👋</h1>
 <p align="center">Junior web developer in Phnom Penh, Cambodia 🇰🇭<br>
 I build practical business web apps: POS, hotel, school and e-commerce systems.</p>
 
@@ -51,7 +51,7 @@ I build practical business web apps: POS, hotel, school and e-commerce systems.<
 ## Let's connect
 
 <!-- EDIT: replace with your real links, delete any you don't use -->
-- 📧 Email: `your-email@example.com`
+- 📧 Email: lunlytayhok@gmail.com
 - 💼 LinkedIn: `https://linkedin.com/in/your-name`
-- ✈️ Telegram: `https://t.me/your-username`
+- ✈️ Telegram: @lunlytayhok
 - 🌐 Portfolio: [personal_web_portfolio](https://github.com/jackyjky123-ship-it/personal_web_portfolio) (add the live URL when it's deployed)
