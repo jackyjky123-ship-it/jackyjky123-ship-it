@@ -49,10 +49,7 @@ Databases & tools
 
 ## GitHub stats
 
-<p align="center">
-  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jackyjky123-ship-it&show_icons=true&hide_border=true&theme=default" />
-  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jackyjky123-ship-it&layout=compact&hide_border=true&theme=default" />
-</p>
+<p align="center"> <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jackyjky123-ship-it&show_icons=true&hide_border=true&theme=default" /> <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jackyjky123-ship-it&layout=compact&hide_border=true&theme=default" /> </p>
 
 ## Let's connect
 
