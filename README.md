@@ -52,6 +52,6 @@ I build practical business web apps: POS, hotel, school and e-commerce systems.<
 
 <!-- EDIT: replace with your real links, delete any you don't use -->
 - 📧 Email: lunlytayhok@gmail.com
-- 💼 LinkedIn: `https://linkedin.com/in/your-name`
+<!-- - 💼 LinkedIn: `https://linkedin.com/in/your-name`-->
 - ✈️ Telegram: @lunlytayhok
 - 🌐 Portfolio: [personal_web_portfolio](https://github.com/jackyjky123-ship-it/personal_web_portfolio) (add the live URL when it's deployed)
