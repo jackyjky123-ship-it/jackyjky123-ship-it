@@ -54,7 +54,7 @@ Databases & tools
 ## Let's connect
 
 <!-- EDIT: replace with your real links, delete any you don't use -->
-- 📧 Email: lunlytayhok@gmail.com
 <!-- - 💼 LinkedIn: `https://linkedin.com/in/your-name`-->
+- 📧 Email: lunlytayhok@gmail.com
 - ✈️ Telegram: @lunlytayhok
 - 🌐 Portfolio: [personal_web_portfolio](https://github.com/jackyjky123-ship-it/personal_web_portfolio) (add the live URL when it's deployed)
